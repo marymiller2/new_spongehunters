@@ -26,7 +26,7 @@ Louisiana! <br> <br>
 
 <center>![](images/lab%20photo%20weveryone.jpeg){width="60%"}</center>
 
-<center><font size="1"> The Team!</font></center>
+<center><font size="5"> The Team!</font></center>
 
 <br> <br>
 
@@ -58,9 +58,9 @@ healthier practices for the environment.
 and I am a second year student at BRCC, after graduating from BRCC I am
 going to transfer to LSU New Orleans and get a bachelor’s in Biology and
 afterwards I’m going to continue work in a lab for a few more years, and
-after I’m going to teach biology at a High School." <br> <br>
+after I’m going to teach biology at a High School. <br> <br>
 ![](images/1000046903.jpeg){width="25%"} <br> Jesse Mehaffey <br>
-Sediment Microscopy, Spring 2025 - <br><br>“Hello! My name is Jesse
+Sediment Microscopy, Spring 2025 - <br><br>Hello! My name is Jesse
 Mehaffey and I am a Pre-Engineering student who is focusing on
 Biological Engineering. After I finish the Pre-Engineering program I
 want to transfer to LSU and double major in Biological Engineering and
@@ -69,7 +69,7 @@ Coastal and Environmental Engineer so I can help save the Earth in any
 way I can, engineering the path to a healthy future for people and for
 the Earth. Fun fact about me, I hold an immense amount of completely
 random knowledge in my head, so if you spend time with me, you’re bound
-to learn something new`!”<br>`{=html} <br>
+to learn something new`!<br>`{=html} <br>
 ![](images/oscar-01){width="25%"} <br>Oscar Mendoza <br> Molecular,
 Summer 2025 - <br> <br> I am working on an associate's degree in science
 at BRCC. After I get my associates, I plan to transfer to LSU and pursue
@@ -114,9 +114,9 @@ but I fell in love with research here in Dr. Miller's lab. My future
 goal is to have my photography published alongside some of my research.
 Outside of the lab I like to dance and do musical theater!<br> <br>
 ![](images/katelyn-01.jpeg){width="25%"} <br> Katelyn Blady <br> Sponge
-ID Microscopy Summer 2026 - <br> <br> Hello, my name is Katelynn. I am a
-BRCC student majoring in Biological Sciences, with plans to transfer to
-a four-year university to pursue a bachelor's degree and a career in
+ID Microscopy, Summer 2026 - <br> <br> Hello, my name is Katelynn. I am
+a BRCC student majoring in Biological Sciences, with plans to transfer
+to a four-year university to pursue a bachelor's degree and a career in
 marine biology. My long-term goal is to focus on marine mammal behavior
 and ecology while contributing to research and conservation efforts that
 help protect these animals and their habitats. In my free time I like to
@@ -129,7 +129,7 @@ I am grateful for the opportunity to be apart of this wonderful team and
 making an impact in my own way. I'm also really big into video games, my
 favorites being Deadlock, Limbus Company, Persona(s), among others.<br>
 <br> ![](images/india-01.jpeg){width="25%"} <br>India Joseph<br>
-Nano-plastic Studies Summer 2026 - <br> <br> Hello everyone! My name is
+Nano-plastic Studies, Summer 2026 - <br> <br> Hello everyone! My name is
 India Joseph and I'm majoring in pre-engineering. After my time at BRCC,
 I am planning on transferring to a university to complete my
 undergraduate degree. I am with the NASA project, where my research
